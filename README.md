@@ -3,14 +3,17 @@
 # Hi, I'm Zehra Burcu
 
 **4th-Year Computer Engineering Student @ Sakarya University**  
-*Privacy-First AI Assistants • RAG Pipelines • Edge Vision • Containerized Infrastructure*
+*Local LLM & AI Assistants • RAG Pipelines • Edge Vision • Containerized Infrastructure*
 
 <br/>
 
-[![Email](https://img.shields.io/badge/Email-1E293B?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:zehra.burcu@ogr.sakarya.edu.tr)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white)](https://www.linkedin.com/in/zehra-burcu-9b77312a3/)
+<a href="mailto:zehraburxu@gmail.com"><img src="https://img.shields.io/badge/Email-1E293B?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/zehra-burcu-9b77312a3/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn" /></a>
 <img src="https://img.shields.io/badge/Sakarya_%2F_Istanbul-1E293B?style=for-the-badge" alt="Location" />
 <img src="https://img.shields.io/badge/Open_to_Internship-0F766E?style=for-the-badge" alt="Open to Internship" />
+
+<br/>
+<sub><a href="mailto:zehraburxu@gmail.com">zehraburxu@gmail.com</a></sub>
 
 </div>
 
